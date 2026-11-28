@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 28, 03:36 PM",
+  "lastUpdated": "Nov 28, 03:44 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -520,24 +520,12 @@
       "status": "played",
       "stats": {
         "possession": [
-          45,
-          55
-        ],
-        "shots": [
-          2,
-          5
-        ],
-        "tackles": [
-          4,
-          3
-        ],
-        "passes": [
-          32,
-          22
+          53,
+          47
         ],
         "corners": [
-          0,
-          5
+          1,
+          0
         ],
         "fouls": [
           0,
@@ -552,21 +540,38 @@
           0
         ],
         "passCompletion": [
-          88,
-          78
+          65,
+          79
         ],
         "shotAccuracy": [
-          100,
-          40
+          66,
+          0
         ],
         "tackleSuccess": [
-          100,
+          84,
           100
+        ],
+        "shots": [
+          3,
+          1
+        ],
+        "tackles": [
+          11,
+          4
+        ],
+        "passes": [
+          23,
+          38
         ]
       },
-      "playerOfTheMatch": null,
+      "playerOfTheMatch": {
+        "player": "Haaland",
+        "rating": "7.4",
+        "goals": 2,
+        "assists": 0
+      },
       "approvedBy": "Steven",
-      "approvedAt": "Nov 28, 03:36 PM"
+      "approvedAt": "Nov 28, 03:44 PM"
     },
     {
       "id": 1795822163058,
