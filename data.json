@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 28, 08:07 PM",
+  "lastUpdated": "Nov 28, 08:59 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -1530,11 +1530,13 @@
       "venue": "Grand Pitch",
       "home": "STARBOY FC",
       "away": "Massey",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 0,
+      "awayScore": 5,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Admin2",
+      "approvedAt": "Nov 28, 08:59 PM"
     },
     {
       "id": 1795822162860,
