@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 28, 02:05 PM",
+  "lastUpdated": "Nov 28, 03:36 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -318,11 +318,63 @@
       "venue": "Main Arena",
       "home": "AFRICHESTER FC",
       "away": "Disciplinary committee",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
-      "stats": null,
-      "playerOfTheMatch": null
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "played",
+      "stats": {
+        "possession": [
+          45,
+          55
+        ],
+        "shots": [
+          2,
+          5
+        ],
+        "tackles": [
+          4,
+          3
+        ],
+        "passes": [
+          32,
+          22
+        ],
+        "corners": [
+          0,
+          5
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "bookings": [
+          0,
+          0
+        ],
+        "offsides": [
+          0,
+          0
+        ],
+        "passCompletion": [
+          88,
+          78
+        ],
+        "shotAccuracy": [
+          100,
+          40
+        ],
+        "tackleSuccess": [
+          100,
+          100
+        ]
+      },
+      "playerOfTheMatch": {
+        "player": "Haaland",
+        "rating": "83.3",
+        "goals": 1,
+        "assists": 1
+      },
+      "approvedBy": "Steven",
+      "approvedAt": "Nov 28, 03:36 PM"
     },
     {
       "id": 1795822162946,
@@ -466,10 +518,55 @@
       "homeScore": 2,
       "awayScore": 0,
       "status": "played",
-      "stats": null,
+      "stats": {
+        "possession": [
+          45,
+          55
+        ],
+        "shots": [
+          2,
+          5
+        ],
+        "tackles": [
+          4,
+          3
+        ],
+        "passes": [
+          32,
+          22
+        ],
+        "corners": [
+          0,
+          5
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "bookings": [
+          0,
+          0
+        ],
+        "offsides": [
+          0,
+          0
+        ],
+        "passCompletion": [
+          88,
+          78
+        ],
+        "shotAccuracy": [
+          100,
+          40
+        ],
+        "tackleSuccess": [
+          100,
+          100
+        ]
+      },
       "playerOfTheMatch": null,
-      "approvedBy": "Admin2",
-      "approvedAt": "Nov 28, 01:36 PM"
+      "approvedBy": "Steven",
+      "approvedAt": "Nov 28, 03:36 PM"
     },
     {
       "id": 1795822163058,
