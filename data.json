@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 28, 03:47 PM",
+  "lastUpdated": "Nov 28, 08:07 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -581,11 +581,13 @@
       "venue": "Grand Pitch",
       "home": "FALCONS FC",
       "away": "Paris CF",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Admin2",
+      "approvedAt": "Nov 28, 08:07 PM"
     },
     {
       "id": 1795822163634,
