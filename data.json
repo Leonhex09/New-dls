@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 28, 08:59 PM",
+  "lastUpdated": "Nov 28, 10:28 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -1626,11 +1626,13 @@
       "venue": "Main Arena",
       "home": "CHARLY FC",
       "away": "Ivy",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Steven",
+      "approvedAt": "Nov 28, 10:28 PM"
     },
     {
       "id": 1795822163633,
