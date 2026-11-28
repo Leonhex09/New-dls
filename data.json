@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 28, 03:44 PM",
+  "lastUpdated": "Nov 28, 03:47 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -1545,10 +1545,60 @@
       "homeScore": 1,
       "awayScore": 2,
       "status": "played",
-      "stats": null,
-      "playerOfTheMatch": null,
-      "approvedBy": "Admin2",
-      "approvedAt": "Nov 28, 02:05 PM"
+      "stats": {
+        "passCompletion": [
+          47,
+          84
+        ],
+        "shotAccuracy": [
+          100,
+          27
+        ],
+        "tackleSuccess": [
+          33,
+          100
+        ],
+        "shots": [
+          1,
+          11
+        ],
+        "tackles": [
+          1,
+          3
+        ],
+        "passes": [
+          16,
+          45
+        ],
+        "corners": [
+          1,
+          1
+        ],
+        "fouls": [
+          0,
+          0
+        ],
+        "bookings": [
+          0,
+          0
+        ],
+        "offsides": [
+          0,
+          0
+        ],
+        "possession": [
+          33,
+          67
+        ]
+      },
+      "playerOfTheMatch": {
+        "player": "De bruyne",
+        "rating": "7.7",
+        "goals": 1,
+        "assists": 0
+      },
+      "approvedBy": "Steven",
+      "approvedAt": "Nov 28, 03:47 PM"
     },
     {
       "id": 1795822163736,
