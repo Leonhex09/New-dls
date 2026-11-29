@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 29, 04:21 PM",
+  "lastUpdated": "Nov 29, 04:28 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -1000,17 +1000,19 @@
     },
     {
       "id": 1795822163287,
-      "group": "Tier 1 Group A",
-      "round": "Matchday 6",
-      "date": "Matchday 6",
+      "group": "Tier 2 Group A",
+      "round": "Matchday 2",
+      "date": "Matchday 2",
       "venue": "Grand Pitch",
-      "home": "STRAIGHT UNIT",
-      "away": "El-bichitor",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "home": "Massey",
+      "away": "Baggie",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Admin2",
+      "approvedAt": "Nov 29, 04:28 PM"
     },
     {
       "id": 1795822163073,
@@ -1695,11 +1697,13 @@
       "venue": "Grand Pitch",
       "home": "Massey",
       "away": "Baggie",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Admin2",
+      "approvedAt": "Nov 29, 04:28 PM"
     },
     {
       "id": 1795822163807,
