@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 29, 04:42 PM",
+  "lastUpdated": "Nov 29, 04:58 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -1697,11 +1697,12 @@
       "venue": "Main Arena",
       "home": "CHARLY FC",
       "away": "AC Milan",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 1,
+      "awayScore": 6,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822163186,
