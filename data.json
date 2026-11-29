@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 29, 05:34 AM",
+  "lastUpdated": "Nov 29, 05:36 AM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -1502,11 +1502,12 @@
       "venue": "Main Arena",
       "home": "TAXZY FC",
       "away": "Gulwe fc",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822163209,
@@ -1516,11 +1517,12 @@
       "venue": "Grand Pitch",
       "home": "KR FC",
       "away": "AC Milan",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822163421,
@@ -1612,11 +1614,12 @@
       "venue": "Grand Pitch",
       "home": "Bluemcclure",
       "away": "THE TIKITAKA MAESTRO",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822163236,
