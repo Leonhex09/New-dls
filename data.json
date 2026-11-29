@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 29, 05:10 PM",
+  "lastUpdated": "Nov 29, 10:38 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -740,11 +740,13 @@
       "venue": "Grand Pitch",
       "home": "STRAIGHT UNIT",
       "away": "Disciplinary committee",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 0,
+      "awayScore": 4,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Admin2",
+      "approvedAt": "Nov 29, 10:38 PM"
     },
     {
       "id": 1795822162957,
