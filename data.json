@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 29, 05:37 AM",
+  "lastUpdated": "Nov 29, 11:27 AM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -704,11 +704,12 @@
       "venue": "Grand Pitch",
       "home": "El-bichitor",
       "away": "Ac millan",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 1,
+      "awayScore": 6,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822162855,
