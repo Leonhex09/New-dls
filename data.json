@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 29, 11:27 AM",
+  "lastUpdated": "Nov 29, 02:47 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -719,11 +719,12 @@
       "venue": "Grand Pitch",
       "home": "FINIX",
       "away": "AFRICHESTER FC",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822163550,
