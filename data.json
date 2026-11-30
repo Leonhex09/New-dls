@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 30, 08:17 PM",
+  "lastUpdated": "Nov 30, 08:40 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -814,11 +814,13 @@
       "venue": "Grand Pitch",
       "home": "UNCLE HIM",
       "away": "FALCONS FC",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Innopro",
+      "approvedAt": "Nov 30, 08:40 PM"
     },
     {
       "id": 1795822163381,
