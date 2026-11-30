@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 29, 10:38 PM",
+  "lastUpdated": "Nov 30, 06:20 AM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -1641,11 +1641,12 @@
       "venue": "Main Arena",
       "home": "STARBOY FC",
       "away": "TAXZY FC",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822163169,
@@ -1655,11 +1656,12 @@
       "venue": "Grand Pitch",
       "home": "Gulwe fc",
       "away": "KR FC",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822163401,
@@ -1669,11 +1671,12 @@
       "venue": "Grand Pitch",
       "home": "Ivy",
       "away": "Bluemcclure",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822163287,
