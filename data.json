@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 30, 06:22 AM",
+  "lastUpdated": "Nov 30, 02:46 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -1746,11 +1746,12 @@
       "venue": "Grand Pitch",
       "home": "AC Milan2",
       "away": "Massey",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822163133,
