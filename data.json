@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 30, 07:43 PM",
+  "lastUpdated": "Nov 30, 07:44 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -799,11 +799,12 @@
       "venue": "Main Arena",
       "home": "FINIX",
       "away": "Ac millan1",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822163583,
