@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 30, 02:46 PM",
+  "lastUpdated": "Nov 30, 07:43 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -756,11 +756,12 @@
       "venue": "Main Arena",
       "home": "Titan city",
       "away": "Disciplinary committee",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822162938,
