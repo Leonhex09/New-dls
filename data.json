@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Nov 30, 09:41 PM",
+  "lastUpdated": "Dec 1, 04:08 AM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -771,11 +771,13 @@
       "venue": "Grand Pitch",
       "home": "STRAIGHT UNIT",
       "away": "Diamond fox fc",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Admin2",
+      "approvedAt": "Dec 1, 04:08 AM"
     },
     {
       "id": 1795822162789,
