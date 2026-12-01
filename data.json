@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Dec 1, 04:08 AM",
+  "lastUpdated": "Dec 1, 05:13 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -1782,11 +1782,13 @@
       "venue": "Grand Pitch",
       "home": "THE TIKITAKA MAESTRO",
       "away": "Baggie",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Innopro",
+      "approvedAt": "Dec 1, 05:13 PM"
     },
     {
       "id": 1795822163331,
