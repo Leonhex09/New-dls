@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Dec 1, 05:17 PM",
+  "lastUpdated": "Dec 1, 05:24 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -834,11 +834,13 @@
       "venue": "Main Arena",
       "home": "El-bichitor",
       "away": "Paris CF",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 0,
+      "awayScore": 7,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Innopro",
+      "approvedAt": "Dec 1, 05:24 PM"
     },
     {
       "id": 1795822162827,
