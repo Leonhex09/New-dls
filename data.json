@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Dec 5, 10:43 PM",
+  "lastUpdated": "Dec 5, 10:44 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -2556,7 +2556,7 @@
   "matchdayOffset": 3,
   "previousMatchdayStartDate": null,
   "rolloverHour": 0,
-  "pinnedMatchday": "",
+  "pinnedMatchday": "Matchday 3",
   "lockUserMatchdaySelection": false,
   "relegateCount": 2,
   "promoteCount": 2,
