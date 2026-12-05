@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Dec 5, 10:22 PM",
+  "lastUpdated": "Dec 5, 10:30 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -1772,11 +1772,12 @@
       "venue": "Main Arena",
       "home": "A disturbed",
       "away": "Gulwe fc",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822163410,
@@ -1802,11 +1803,12 @@
       "venue": "Grand Pitch",
       "home": "KR FC",
       "away": "Bluemcclure",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822163684,
