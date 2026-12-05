@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Dec 5, 10:44 PM",
+  "lastUpdated": "Dec 5, 11:43 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -906,11 +906,13 @@
       "venue": "Main Arena",
       "home": "UNCLE HIM",
       "away": "STRAIGHT UNIT",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Innopro",
+      "approvedAt": "Dec 5, 11:43 PM"
     },
     {
       "id": 1795822163046,
