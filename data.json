@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Dec 5, 11:43 PM",
+  "lastUpdated": "Dec 6, 08:47 AM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -1877,11 +1877,12 @@
       "venue": "Grand Pitch",
       "home": "A disturbed",
       "away": "Liva",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 6,
+      "awayScore": 3,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Master Admin"
     },
     {
       "id": 1795822163386,
