@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Dec 6, 08:47 AM",
+  "lastUpdated": "Dec 6, 09:54 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -864,11 +864,13 @@
       "venue": "Grand Pitch",
       "home": "FINIX",
       "away": "Paris CF",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Star",
+      "approvedAt": "Dec 6, 09:54 PM"
     },
     {
       "id": 1795822163695,
