@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Dec 6, 09:54 PM",
+  "lastUpdated": "Dec 9, 09:24 PM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -1908,11 +1908,13 @@
       "venue": "Grand Pitch",
       "home": "STARBOY FC",
       "away": "Baggie",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Innopro",
+      "approvedAt": "Dec 9, 09:24 PM"
     },
     {
       "id": 1795822163508,
