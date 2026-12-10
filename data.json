@@ -1,7 +1,7 @@
 {
   "tournamentName": "DLS Champions League 2026",
   "season": "SEASON 1 • TIERED STAGE",
-  "lastUpdated": "Dec 9, 09:29 PM",
+  "lastUpdated": "Dec 10, 05:06 AM",
   "qualifyCount": 8,
   "groups": [
     {
@@ -1853,11 +1853,13 @@
       "venue": "Main Arena",
       "home": "Massey",
       "away": "THE TIKITAKA MAESTRO",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "played",
       "stats": null,
-      "playerOfTheMatch": null
+      "playerOfTheMatch": null,
+      "approvedBy": "Innopro",
+      "approvedAt": "Dec 10, 05:06 AM"
     },
     {
       "id": 1795822163795,
